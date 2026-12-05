@@ -1,4 +1,4 @@
-FROM node:10.6.0-alpine@sha256:c30b9a5bb5faba796d4df5c74310702e25bcca227786310dae9b5a08498b5e4a
+FROM node:26.14.0-alpine@sha256:25872ce423ce85ce4998f8add762111cafba01acd22447fb776e30ec0b11938b
 
 LABEL maintainer "Leonardo Gatica <lgatica@protonmail.com>"
 
